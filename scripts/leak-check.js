@@ -15,7 +15,7 @@ import { existsSync, readFileSync, statSync } from "node:fs";
 // Made-up IDs for examples and tests: a letter, then zeros, then a few digits.
 const PLACEHOLDER_SLACK_ID = /^[A-Z]0{5,}\d{1,4}$/;
 
-const ALLOWED_EMAILS = [/^security@deriv\.com$/i, /@users\.noreply\.github\.com$/i, /@example\.(com|org|net)$/i];
+const ALLOWED_EMAILS = [/^security@deriv\.com$/i, /^opensource-conduct@deriv\.com$/i, /@users\.noreply\.github\.com$/i, /@example\.(com|org|net)$/i];
 
 export const RULES = [
   { name: "private key", pattern: /-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/ },
