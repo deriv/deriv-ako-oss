@@ -6,4 +6,4 @@ In short: be respectful, assume good intent, welcome newcomers, and keep discuss
 
 ## Reporting
 
-Report unacceptable behaviour to [security@deriv.com](mailto:security@deriv.com) with "Deriv AKO conduct" in the subject. Reports are handled confidentially by the maintainers, who may warn, temporarily ban or permanently ban anyone who breaks this code, as set out in the Contributor Covenant's enforcement guidelines.
+Report unacceptable behaviour to [opensource-conduct@deriv.com](mailto:opensource-conduct@deriv.com) with "Deriv AKO conduct" in the subject. Reports are handled confidentially by the maintainers, who may warn, temporarily ban or permanently ban anyone who breaks this code, as set out in the Contributor Covenant's enforcement guidelines.

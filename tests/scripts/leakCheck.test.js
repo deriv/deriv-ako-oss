@@ -19,7 +19,7 @@ test("real-looking Slack IDs and links are caught, placeholders are not", () => 
 
 test("emails are caught unless they're the security contact, no-reply or example", () => {
   assert.deepEqual(rulesHit("by someone@acme.io"), ["email address"]);
-  assert.deepEqual(rulesHit("security@deriv.com, 1+bot@users.noreply.github.com, alice@example.com"), []);
+  assert.deepEqual(rulesHit("security@deriv.com, opensource-conduct@deriv.com, 1+bot@users.noreply.github.com, alice@example.com"), []);
 });
 
 test("the denylist comes from the environment, skipping comments and blanks", () => {
